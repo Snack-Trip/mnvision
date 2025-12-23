@@ -1,0 +1,1 @@
+{"filename": "2x3x3_random_frame_00136-1.npy", "layer": 1}

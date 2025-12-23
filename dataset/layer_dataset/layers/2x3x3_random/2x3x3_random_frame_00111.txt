@@ -1,0 +1,4 @@
+{"filename": "2x3x3_random_frame_00111-1.npy", "layer": 1}
+{"filename": "2x3x3_random_frame_00111-2.npy", "layer": 2}
+{"filename": "2x3x3_random_frame_00111-3.npy", "layer": 1}
+{"filename": "2x3x3_random_frame_00111-4.npy", "layer": 1}
